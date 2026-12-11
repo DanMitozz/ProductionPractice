@@ -1,0 +1,131 @@
+{
+  "archive": {
+    "bundles": 926
+  },
+  "files": {
+    "app": 57718,
+    "access": 844,
+    "tunnel_error": 844,
+    "native": 1098,
+    "other": 2046
+  },
+  "accounts": 787,
+  "accounts_matched": 787,
+  "matched_by_role": {
+    "guest": 553,
+    "client": 234
+  },
+  "accounts_with_app_logs": 787,
+  "event_date_range": [
+    "2025-05-21",
+    "2026-09-28"
+  ],
+  "lines": {
+    "appinfo_start": 34875,
+    "appinfo_401": 62946,
+    "auth401": 49402,
+    "start": 59196,
+    "success": 49168,
+    "time_limit": 3564,
+    "traffic_limit": 1521,
+    "config_error": 4869,
+    "failed": 5435,
+    "interrupted": 915,
+    "dns": 463336,
+    "reset": 6359,
+    "appinfo_failed": 2668
+  },
+  "bundles_with_marker": {
+    "traffic_limit": 345,
+    "success": 821,
+    "appinfo_start": 926,
+    "app_file": 926,
+    "appinfo_401": 810,
+    "failed": 812,
+    "time_limit": 414,
+    "start": 904,
+    "config_error": 804,
+    "auth401": 835,
+    "interrupted": 158,
+    "dns": 679,
+    "reset": 312,
+    "appinfo_failed": 486,
+    "native_download_counter": 219
+  },
+  "accounts_with_marker": {
+    "traffic_limit": 288,
+    "success": 692,
+    "appinfo_start": 787,
+    "app_file": 787,
+    "appinfo_401": 681,
+    "failed": 684,
+    "time_limit": 354,
+    "start": 770,
+    "config_error": 676,
+    "auth401": 701,
+    "interrupted": 118,
+    "dns": 571,
+    "reset": 243,
+    "appinfo_failed": 399,
+    "native_download_counter": 171
+  },
+  "connection_attempts": {
+    "success": {
+      "total": 41228,
+      "dns": 133,
+      "any_listed_marker": 228,
+      "reset": 99,
+      "accounts": 679
+    },
+    "failed": {
+      "total": 5205,
+      "config_error": 4855,
+      "any_listed_marker": 4860,
+      "dns": 74,
+      "reset": 44,
+      "accounts": 681
+    },
+    "no_terminal": {
+      "total": 11971,
+      "accounts": 599
+    },
+    "interrupted": {
+      "total": 792,
+      "dns": 3,
+      "any_listed_marker": 3,
+      "accounts": 101
+    }
+  },
+  "startup": {
+    "starts": 47506,
+    "start_then_401": 31059,
+    "start_then_logged_failure": 3946,
+    "start_401_then_logged_failure": 400
+  },
+  "traffic_counter_units": {
+    "(unspecified)": 92088
+  },
+  "limit_users_join": {
+    "matched": 288,
+    "by_role": {
+      "guest": 209,
+      "client": 79
+    },
+    "other_marker_accounts": {
+      "success": 288,
+      "appinfo_start": 288,
+      "app_file": 288,
+      "appinfo_401": 285,
+      "failed": 275,
+      "time_limit": 231,
+      "start": 288,
+      "config_error": 272,
+      "auth401": 287,
+      "interrupted": 45,
+      "dns": 269,
+      "reset": 124,
+      "appinfo_failed": 188,
+      "native_download_counter": 73
+    }
+  }
+}

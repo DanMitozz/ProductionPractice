@@ -1,0 +1,293 @@
+{
+  "orders": {
+    "users": 1844880,
+    "users_span": [
+      "2024-11-21 10:15:54.434495",
+      "2026-09-29 12:17:10.740451"
+    ],
+    "orders": 136006,
+    "orders_span": [
+      "2025-04-17 12:23:38.983054",
+      "2026-09-29 11:42:30.500979"
+    ],
+    "regular_paid_orders": 47489,
+    "unmatched_buyer_ids": 0,
+    "trials_from_user": 22197,
+    "trials_from_paid_order": 22193,
+    "only_user_trial": 5,
+    "only_order_trial": 1,
+    "negative_registration_to_purchase": 4412,
+    "same_timestamp": 0,
+    "path": {
+      "no_observed_trial": {
+        "n": 6701
+      },
+      "trial_after_purchase": {
+        "n": 145
+      },
+      "trial_before_or_at_purchase": {
+        "n": 12438
+      }
+    },
+    "trial_to_purchase_hours": {
+      "0.25": 72.006,
+      "0.5": 72.012,
+      "0.75": 72.02,
+      "0.9": 122.491,
+      "0.95": 283.242,
+      "0.99": 1462.092
+    },
+    "trial_to_purchase_intervals": {
+      "(-0.01, 24.0]": 147,
+      "(24.0, 48.0]": 50,
+      "(48.0, 70.0]": 65,
+      "(70.0, 74.0]": 9802,
+      "(74.0, 96.0]": 779,
+      "(96.0, 168.0]": 683,
+      "(168.0, inf]": 912
+    },
+    "subscription_match": {
+      "subscriptions": 69968,
+      "paid_regular_orders_linked": 47486,
+      "orders_matching_user_and_product": 47484
+    }
+  },
+  "devices": {
+    "rows": 2381480,
+    "valid_unique_pairs": 678590,
+    "represented_accounts": 629631,
+    "keys": 32577,
+    "keys_multiple_accounts": 5970,
+    "keys_with_trial_accounts": 2825,
+    "trial_accounts": 20662,
+    "keys_multiple_trial_accounts": 528,
+    "keys_three_plus_trial_accounts": 310,
+    "multiple_trial_accounts": 19423,
+    "administrative_gap_hours": {
+      "0.25": 1.226,
+      "0.5": 5.211,
+      "0.75": 39.882,
+      "0.9": 213.033,
+      "0.95": 536.109,
+      "0.99": 2151.598
+    },
+    "gaps_total": 23140,
+    "gaps_60_to_84h": 788,
+    "keys_gap_60_to_84h": 151,
+    "gaps_under_24h": 16269,
+    "gaps_24_to_48h": 1535,
+    "gaps_48_to_60h": 511,
+    "gaps_over_84h": 4037,
+    "by_os": {
+      "android": {
+        "keys": 513,
+        "multi": 357,
+        "three": 290
+      },
+      "ios": {
+        "keys": 2312,
+        "multi": 171,
+        "three": 20
+      }
+    }
+  },
+  "connection_files": {
+    "user_connection_logs_02_26.csv": {
+      "rows": 1317322,
+      "no_subscription": 1288742,
+      "dates": [
+        "2026-02-01 00:00:01.551563",
+        "2026-02-28 23:59:58.729072"
+      ]
+    },
+    "user_connection_logs_03_04_26.csv": {
+      "rows": 1506150,
+      "no_subscription": 1232569,
+      "dates": [
+        "2026-03-01 00:00:06.641259",
+        "2026-04-30 23:59:59.135461"
+      ]
+    },
+    "user_connection_logs_05_26.csv": {
+      "rows": 997914,
+      "no_subscription": 719904,
+      "dates": [
+        "2026-05-01 00:00:01.677715",
+        "2026-05-31 23:59:59.254741"
+      ]
+    },
+    "user_connection_logs_06_26.csv": {
+      "rows": 2425983,
+      "no_subscription": 2036096,
+      "dates": [
+        "2026-06-01 00:00:00.201578",
+        "2026-06-30 23:59:55.833636"
+      ]
+    },
+    "user_connection_logs_07_26.csv": {
+      "rows": 3295038,
+      "no_subscription": 2886646,
+      "dates": [
+        "2026-07-01 00:00:00.625211",
+        "2026-07-31 23:59:59.537136"
+      ]
+    },
+    "user_connection_logs_08_26.csv": {
+      "rows": 5248691,
+      "no_subscription": 4764048,
+      "dates": [
+        "2026-08-01 00:00:00.258965",
+        "2026-08-31 23:59:59.719611"
+      ]
+    },
+    "user_connection_logs_09_26.csv": {
+      "rows": 7959312,
+      "no_subscription": 7155339,
+      "dates": [
+        "2026-09-01 00:00:00.055600",
+        "2026-09-29 13:42:38.060870"
+      ]
+    }
+  },
+  "free_before_purchase": {
+    "no_observed_trial": {
+      "buyers": 6701,
+      "observed_n": 1937,
+      "free_first_to_purchase_days": {
+        "0.25": 1.816,
+        "0.5": 10.578,
+        "0.75": 53.966,
+        "0.9": 125.166,
+        "0.95": 168.704,
+        "0.99": 220.934
+      },
+      "free_first_to_trial_or_purchase_days": {
+        "0.25": 1.816,
+        "0.5": 10.578,
+        "0.75": 53.966,
+        "0.9": 125.166,
+        "0.95": 168.704,
+        "0.99": 220.934
+      }
+    },
+    "trial_after_purchase": {
+      "buyers": 145,
+      "observed_n": 34,
+      "free_first_to_purchase_days": {
+        "0.25": 3.036,
+        "0.5": 7.536,
+        "0.75": 28.567,
+        "0.9": 85.411,
+        "0.95": 123.663,
+        "0.99": 162.253
+      },
+      "free_first_to_trial_or_purchase_days": {
+        "0.25": 3.036,
+        "0.5": 7.536,
+        "0.75": 28.567,
+        "0.9": 85.411,
+        "0.95": 123.663,
+        "0.99": 162.253
+      }
+    },
+    "trial_before_or_at_purchase": {
+      "buyers": 12438,
+      "observed_n": 2427,
+      "free_first_to_purchase_days": {
+        "0.25": 6.359,
+        "0.5": 16.817,
+        "0.75": 45.707,
+        "0.9": 93.52,
+        "0.95": 133.698,
+        "0.99": 206.931
+      },
+      "free_first_to_trial_or_purchase_days": {
+        "0.25": 2.891,
+        "0.5": 12.168,
+        "0.75": 39.465,
+        "0.9": 84.83,
+        "0.95": 122.674,
+        "0.99": 194.61
+      }
+    }
+  },
+  "ads": {
+    "all_rows": 7552651,
+    "dates": [
+      "2025-11-29 00:00:01",
+      "2026-09-29 11:53:44.951452"
+    ],
+    "window": [
+      "2026-09-02 00:00:00",
+      "2026-09-29 00:00:00"
+    ],
+    "ad_days": 419955,
+    "ad_days_with_connections": 410655,
+    "segments": {
+      "linked_only": {
+        "days": 153245,
+        "accounts": 11210,
+        "ad_days": 38,
+        "views": 56,
+        "positive_day_quantiles": {
+          "0.25": 1.0,
+          "0.5": 1.0,
+          "0.75": 1.0,
+          "0.9": 2.0,
+          "0.95": 2.15,
+          "0.99": 9.3
+        }
+      },
+      "mixed": {
+        "days": 2266,
+        "accounts": 2064,
+        "ad_days": 478,
+        "views": 1253,
+        "positive_day_quantiles": {
+          "0.25": 1.0,
+          "0.5": 1.0,
+          "0.75": 2.0,
+          "0.9": 5.0,
+          "0.95": 8.15,
+          "0.99": 16.0
+        }
+      },
+      "unlinked_only": {
+        "days": 2263537,
+        "accounts": 585345,
+        "ad_days": 410139,
+        "views": 1427055,
+        "positive_day_quantiles": {
+          "0.25": 1.0,
+          "0.5": 2.0,
+          "0.75": 4.0,
+          "0.9": 8.0,
+          "0.95": 11.0,
+          "0.99": 22.0
+        }
+      }
+    },
+    "by_connection_count": {
+      "1": {
+        "days": 962197,
+        "ad_days": 36128,
+        "views": 63105
+      },
+      "2-3": {
+        "days": 725803,
+        "ad_days": 110511,
+        "views": 231677
+      },
+      "4-9": {
+        "days": 469808,
+        "ad_days": 189209,
+        "views": 650068
+      },
+      "10+": {
+        "days": 105729,
+        "ad_days": 74291,
+        "views": 482205
+      }
+    }
+  }
+}

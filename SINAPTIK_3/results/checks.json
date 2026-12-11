@@ -1,0 +1,282 @@
+{
+  "first_order_pre_payment": {
+    "f": 19283,
+    "t": 1
+  },
+  "peak_pre_payment": {
+    "f": 9802
+  },
+  "outside_peak_after_trial_pre_payment": {
+    "f": 2636
+  },
+  "negative_age_by_trial_flag": {
+    "False": 4352,
+    "True": 60
+  },
+  "negative_age_by_was_guest": {
+    "f": 2585,
+    "t": 1827
+  },
+  "negative_age_hours": {
+    "0.25": 2.906,
+    "0.5": 2.957,
+    "0.75": 2.975,
+    "0.9": 2.983,
+    "0.95": 2.985,
+    "0.99": 2.99
+  },
+  "trial_timestamps_absolute_difference_seconds": {
+    "0.25": 0.002,
+    "0.5": 0.003,
+    "0.75": 0.004,
+    "0.9": 0.005,
+    "0.95": 0.007,
+    "0.99": 0.022
+  },
+  "trial_timestamps_difference_over_one_hour": 1,
+  "order_created_to_updated_hours": {
+    "0.25": 0.001,
+    "0.5": 0.005,
+    "0.75": 0.016,
+    "0.9": 0.033,
+    "0.95": 0.05,
+    "0.99": 0.106
+  },
+  "registration_clock": {
+    "accounts_with_sessions": 1841654,
+    "inferred_moscow": 1837987,
+    "inferred_utc": 2119,
+    "undetermined": 4774,
+    "negative_after_correction": 2,
+    "buyers_with_reconciled_registration": 19194,
+    "buyer_age_days": {
+      "trial_before": {
+        "n": 12358,
+        "quantiles": {
+          "0.25": 3.002,
+          "0.5": 3.073,
+          "0.75": 14.339,
+          "0.9": 69.165,
+          "0.95": 121.726,
+          "0.99": 240.801
+        }
+      },
+      "no_trial": {
+        "n": 6691,
+        "quantiles": {
+          "0.25": 0.001,
+          "0.5": 0.004,
+          "0.75": 3.073,
+          "0.9": 54.347,
+          "0.95": 128.115,
+          "0.99": 320.428
+        }
+      },
+      "trial_after": {
+        "n": 143,
+        "quantiles": {
+          "0.25": 0.002,
+          "0.5": 0.016,
+          "0.75": 9.085,
+          "0.9": 49.422,
+          "0.95": 83.442,
+          "0.99": 225.174
+        }
+      }
+    },
+    "mature_cohort": {
+      "n": 613490,
+      "pay_7d": 3857,
+      "pay_30d": 4240,
+      "pay_30d_without_trial": 2214,
+      "pay_30d_with_trial": 2026
+    }
+  },
+  "subscription_clock": {
+    "trial_links": 22198,
+    "created_after_order_updated_seconds": {
+      "0.25": 0.001,
+      "0.5": 0.001,
+      "0.75": 0.001,
+      "0.9": 0.002,
+      "0.95": 0.004,
+      "0.99": 0.017
+    },
+    "trial_expiry_after_order_updated_hours": {
+      "0.25": 72.0,
+      "0.5": 72.0,
+      "0.75": 72.0,
+      "0.9": 72.0,
+      "0.95": 72.0,
+      "0.99": 72.0
+    }
+  },
+  "key_sensitivity": [
+    {
+      "os": "android",
+      "min_users": 1,
+      "max_users": 5,
+      "keys": 73,
+      "multi_trial_keys": 7,
+      "three_plus_trial_keys": 1,
+      "trials": 81,
+      "gaps": 8,
+      "gaps_60_84": 0,
+      "keys_with_gap_60_84": 0
+    },
+    {
+      "os": "android",
+      "min_users": 6,
+      "max_users": 20,
+      "keys": 93,
+      "multi_trial_keys": 36,
+      "three_plus_trial_keys": 11,
+      "trials": 152,
+      "gaps": 59,
+      "gaps_60_84": 7,
+      "keys_with_gap_60_84": 1
+    },
+    {
+      "os": "android",
+      "min_users": 21,
+      "max_users": 100,
+      "keys": 125,
+      "multi_trial_keys": 95,
+      "three_plus_trial_keys": 64,
+      "trials": 425,
+      "gaps": 300,
+      "gaps_60_84": 15,
+      "keys_with_gap_60_84": 12
+    },
+    {
+      "os": "android",
+      "min_users": 101,
+      "max_users": 1000,
+      "keys": 154,
+      "multi_trial_keys": 151,
+      "three_plus_trial_keys": 146,
+      "trials": 2354,
+      "gaps": 2200,
+      "gaps_60_84": 151,
+      "keys_with_gap_60_84": 61
+    },
+    {
+      "os": "android",
+      "min_users": 1001,
+      "max_users": null,
+      "keys": 68,
+      "multi_trial_keys": 68,
+      "three_plus_trial_keys": 68,
+      "trials": 20427,
+      "gaps": 20359,
+      "gaps_60_84": 597,
+      "keys_with_gap_60_84": 68
+    },
+    {
+      "os": "ios",
+      "min_users": 1,
+      "max_users": 5,
+      "keys": 2286,
+      "multi_trial_keys": 159,
+      "three_plus_trial_keys": 15,
+      "trials": 2463,
+      "gaps": 177,
+      "gaps_60_84": 7,
+      "keys_with_gap_60_84": 6
+    },
+    {
+      "os": "ios",
+      "min_users": 6,
+      "max_users": 20,
+      "keys": 18,
+      "multi_trial_keys": 8,
+      "three_plus_trial_keys": 4,
+      "trials": 49,
+      "gaps": 31,
+      "gaps_60_84": 11,
+      "keys_with_gap_60_84": 3
+    },
+    {
+      "os": "ios",
+      "min_users": 21,
+      "max_users": 100,
+      "keys": 4,
+      "multi_trial_keys": 3,
+      "three_plus_trial_keys": 1,
+      "trials": 9,
+      "gaps": 5,
+      "gaps_60_84": 0,
+      "keys_with_gap_60_84": 0
+    },
+    {
+      "os": "ios",
+      "min_users": 101,
+      "max_users": 1000,
+      "keys": 4,
+      "multi_trial_keys": 1,
+      "three_plus_trial_keys": 0,
+      "trials": 5,
+      "gaps": 1,
+      "gaps_60_84": 0,
+      "keys_with_gap_60_84": 0
+    },
+    {
+      "os": "ios",
+      "min_users": 1001,
+      "max_users": null,
+      "keys": 0,
+      "multi_trial_keys": 0,
+      "three_plus_trial_keys": 0,
+      "trials": 0,
+      "gaps": 0,
+      "gaps_60_84": 0,
+      "keys_with_gap_60_84": 0
+    }
+  ],
+  "max_accounts_by_device_key": {
+    "android": [
+      104881,
+      79696,
+      78067,
+      73313,
+      34445
+    ],
+    "ios": [
+      381,
+      315,
+      296,
+      228,
+      213
+    ]
+  },
+  "push_token": [
+    {
+      "source": "fcm",
+      "tokens": 283084,
+      "trial_tokens": 12500,
+      "multi_trial_tokens": 194,
+      "three_plus_trial_tokens": 36,
+      "gaps": 261,
+      "gaps_60_84": 54,
+      "gaps_36_to_under_60": 8,
+      "gaps_over_84_to_108": 24,
+      "tokens_with_60_to_84h_gap": 34,
+      "tokens_with_two_or_more_60_to_84h_gaps": 11,
+      "keys_with_same_token_and_multiple_trial_accounts": 190
+    },
+    {
+      "source": "hms",
+      "tokens": 0,
+      "trial_tokens": 0,
+      "multi_trial_tokens": 0,
+      "three_plus_trial_tokens": 0,
+      "gaps": 0,
+      "gaps_60_84": 0,
+      "gaps_36_to_under_60": 0,
+      "gaps_over_84_to_108": 0,
+      "tokens_with_60_to_84h_gap": 0,
+      "tokens_with_two_or_more_60_to_84h_gaps": 0,
+      "keys_with_same_token_and_multiple_trial_accounts": 0
+    }
+  ]
+}
